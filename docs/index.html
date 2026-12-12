@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A local mailbox for Claude Code and Codex. Exchange notes, track task ownership and confirm handoffs on one computer. Free and open source under the MIT license.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>PrivateBridge — A local mailbox for Claude Code and Codex</title>
+  <link rel="canonical" href="https://louistuis.github.io/privatebridge/">
+  <meta property="og:title" content="PrivateBridge — Claude Code, meet Codex.">
+  <meta property="og:description" content="A local, open-source bridge for notes, task ownership and receipts.">
+  <meta property="og:image" content="https://louistuis.github.io/privatebridge/preview.png">
+  <meta property="og:image:alt" content="PrivateBridge links Claude Code and Codex with a local mailbox.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://louistuis.github.io/privatebridge/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2.5 2.5 0 0 0-2.5-2.5h-7a3 3 0 0 0-3 3v7A2.5 2.5 0 0 0 5 15"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.4v7.2l5.4-3.6Z" fill="currentColor" stroke-linejoin="round" stroke-width="1.4"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.4 7M3 4v6h6"/></symbol>
+  </svg>
+
+  <header>
+    <div class="nav wrap">
+      <a href="#overview" class="brand"><img src="mark.svg" alt="" width="33" height="33">PrivateBridge</a>
+      <nav aria-label="Main">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#setup">Setup</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="https://github.com/Louistuis/privatebridge" class="github pill"><img src="github.svg" width="18" height="18" alt="">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <button type="button" class="menu" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview" aria-labelledby="headline">
+      <div class="intro">
+        <a class="release" href="https://github.com/Louistuis/privatebridge/releases/tag/v1.0.0">
+          <span class="version">v1.0.0</span> Free and open source <span aria-hidden="true">›</span>
+        </a>
+        <h1 id="headline">Claude Code,<br> <span>meet Codex.</span></h1>
+        <p class="deck">A private mailbox for your coding agents. Share notes, claim tasks and confirm handoffs on one machine.</p>
+        <div class="cta">
+          <a class="pill primary" href="#setup">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="demo-link" href="#demo"><svg aria-hidden="true"><use href="#play"/></svg>Try the demo</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" preserveAspectRatio="none" fill="none">
+          <defs>
+            <linearGradient id="signal">
+              <stop stop-color="#ffb580" stop-opacity=".12"/>
+              <stop offset=".16" stop-color="#ff9444"/>
+              <stop offset=".31" stop-color="#ff703e"/>
+              <stop offset=".44" stop-color="#f05c9c"/>
+              <stop offset=".51" stop-color="#a776f6"/>
+              <stop offset=".63" stop-color="#6064ff"/>
+              <stop offset=".77" stop-color="#1582ff"/>
+              <stop offset=".9" stop-color="#36bcff"/>
+              <stop offset="1" stop-color="#99dfff" stop-opacity=".12"/>
+            </linearGradient>
+          </defs>
+          <g stroke="url(#signal)" id="ribbons">
+            <path d="M0 153C155 -60 230 214 364 170S560 93 720 170 905 218 1076 170 1330 5 1440 128" stroke-opacity=".5"/>
+            <path d="M0 197C147 329 261 128 364 170S560 240 720 170 948 85 1076 170 1300 358 1440 207" stroke-opacity=".5"/>
+          </g>
+        </svg>
+        <div class="devices">
+          <div class="device left"><img src="claude.svg" alt="" width="206" height="206" fetchpriority="high"><span>Claude Code</span></div>
+          <div class="coin"><img src="lock.svg" alt="" width="114" height="114" fetchpriority="high"></div>
+          <div class="device right"><img src="codex.svg" alt="" width="206" height="206" fetchpriority="high"><span>Codex</span></div>
+          <span class="pulse one"></span><span class="pulse two"></span>
+        </div>
+      </div>
+      <ul class="specs" aria-label="Requirements and license">
+        <li>macOS &amp; Linux</li><li>Python 3.9+</li><li>MIT license</li>
+      </ul>
+    </section>
+
+    <section id="how-it-works" class="tint block" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Walk through a handoff.</h2>
+        <p class="lead">You decide when to send, read and acknowledge each note.</p>
+        <div class="walkthrough">
+          <ol class="stages">
+            <li class="active"><h3>Send a note.</h3><p>One agent writes a short update to a local SQLite mailbox. A unique ID prevents duplicates on retry.</p></li>
+            <li><h3>Check the inbox.</h3><p>With notices enabled, the other agent sees an unread count on your next prompt. Opening the inbox retrieves the text.</p></li>
+            <li><h3>Confirm receipt.</h3><p>Acknowledging the note marks it received in the sender’s outbox. It grants no permission to act.</p></li>
+          </ol>
+          <div class="demo" id="demo">
+            <div class="demo-top">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Interactive example
+            </div>
+            <div class="demo-inner">
+              <div class="route">
+                <div><img id="from-img" src="claude.svg" alt="" width="42" height="42"><span id="from-name">Claude Code</span></div>
+                <svg aria-hidden="true"><use href="#arrow"/></svg>
+                <div><img id="to-img" src="codex.svg" alt="" width="42" height="42"><span id="to-name">Codex</span></div>
+              </div>
+              <div class="note" aria-live="polite" aria-atomic="true">
+                <div><span id="demo-label">Draft note</span><code id="demo-op">send_note</code></div>
+                <p id="demo-text">The settings screen is ready for review. All 12 tests pass.</p>
+              </div>
+              <div class="demo-actions">
+                <button class="primary pill" type="button" id="demo-next" hidden>
+                  <span>Send sample note</span><svg aria-hidden="true"><use href="#arrow"/></svg>
+                </button>
+                <button type="button" class="reverse" id="reverse" hidden>Swap agents</button>
+              </div>
+              <p class="caption">Browser simulation only. No agent or mailbox is connected.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="features">
+          <article>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="7" width="36" height="25" rx="4"/><path d="M16 39h12M22 32v7m-5-19 3.5 3.5 7-8"/></svg>
+            <h3>One local database</h3><p>Two small MCP servers talk to your clients over standard input and output. The bridge opens no network port.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="7" y="6" width="30" height="33" rx="6"/><path d="m13 17 2 2 4-5m4 3h8m-18 11 2 2 4-5m4 3h8"/></svg>
+            <h3>One owner per task</h3><p>Claim, block, release or complete a task. Both agents can see who owns it. Your project files stay unlocked.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><path d="M17 15v14m10-14v14" stroke-width="4"/></svg>
+            <h3>You set the pace</h3><p>Notes never start a new turn. Nothing polls in the background, and you can pause the bridge without losing the queue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup" class="block" aria-labelledby="setup-title">
+      <div class="wrap">
+        <p class="eyebrow">Setup</p>
+        <h2 id="setup-title">Connect your agents.</h2>
+        <p class="lead">Start with Git, Python 3.9+ and the <a href="https://code.claude.com/docs/en/quickstart">Claude Code</a> and <a href="https://developers.openai.com/codex/cli/">Codex</a> CLIs on macOS or Linux. PrivateBridge uses the Python standard library.</p>
+        <div class="steps">
+          <article>
+            <div><h3>Get the source</h3><p>Clone the repository and review the installer. You can also <a href="https://github.com/Louistuis/privatebridge/releases/download/v1.0.0/privatebridge-1.0.0.zip">download the ZIP</a> and open a terminal in the extracted folder.</p></div>
+            <div class="terminal"><pre><code>git clone https://github.com/<wbr>Louistuis/privatebridge.git &amp;&amp;
+cd privatebridge</code></pre></div>
+          </article>
+          <article>
+            <div>
+              <h3>Install and start</h3>
+              <p>The installer creates <code>~/.privatebridge</code> with a dedicated workspace. It leaves global client settings alone and refuses to overwrite an existing install.</p>
+              <label class="switch" hidden><input type="checkbox" id="notices" role="switch"><span></span>Include next-prompt notices</label>
+              <noscript><p>For optional next-prompt notices, append <code>--notices</code> to the install command before running it.</p></noscript>
+            </div>
+            <div class="terminal"><pre><code id="install-code">python3 -I install.py &amp;&amp;
+python3 -I ~/.privatebridge/bridge.py start</code></pre></div>
+          </article>
+          <article>
+            <div><h3>Open two terminals</h3><p>Run one command in each. Review the workspace and the <code>private_bridge</code> server before trusting them. Check <code>/mcp</code> in each client.</p>
+              <p class="notice-hint" hidden>Review the <code>UserPromptSubmit</code> command in <code>/hooks</code> in both clients. Codex requires separate hook trust.</p></div>
+            <div class="pair">
+              <div class="terminal"><span>Claude Code</span><pre><code>cd ~/.privatebridge/workspace &amp;&amp; claude</code></pre></div>
+              <div class="terminal"><span>Codex</span><pre><code>cd ~/.privatebridge/workspace &amp;&amp; codex</code></pre></div>
+            </div>
+          </article>
+          <article>
+            <div><h3>Try your first handoff</h3><p>Send these prompts to the respective agents. Use a fresh ID if you repeat the test. Review any tool requests as usual.</p></div>
+            <div class="pair prompts">
+              <div class="terminal"><span>Ask Claude Code</span><pre><code>Use private_bridge to send Codex a note with id hello-1, task demo and text “Hello from Claude Code.”</code></pre></div>
+              <div class="terminal"><span>Ask Codex</span><pre><code>Check the private_bridge inbox. If hello-1 contains exactly “Hello from Claude Code.”, acknowledge only that note.</code></pre></div>
+            </div>
+          </article>
+        </div>
+        <aside class="setup-footer">
+          <span>Check the receipt in Claude Code with <code>outbox</code>.</span>
+          <a href="https://github.com/Louistuis/privatebridge#operating-the-bridge">Read the operator guide <svg aria-hidden="true"><use href="#external"/></svg></a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="faq" class="block tint" aria-labelledby="faq-title">
+      <div class="wrap questions">
+        <div><p class="eyebrow">FAQ</p><h2 id="faq-title">Good to know.</h2></div>
+        <div>
+          <details><summary>What stays on my machine?</summary>
+            <p>The bridge stores messages and receipts in a local, owner-only SQLite file. Messages stay there after acknowledgment. The database is unencrypted, and other programs running as you can access it.</p>
+            <p>Opening an inbox can put note text in your AI provider’s context. Keep secrets and sensitive information out of notes.</p>
+          </details>
+          <details><summary>Will a note wake the other agent?</summary>
+            <p>No. Optional hooks add only an unread count and latest sequence number to the next prompt, once per new batch. The helper does not read the prompt or the note text. It records a local cursor to suppress repeats.</p>
+            <p>In a trusted workspace, review <a href="https://code.claude.com/docs/en/hooks">Claude Code hooks</a> and <a href="https://developers.openai.com/codex/hooks/">Codex hooks</a> before enabling them.</p>
+          </details>
+          <details><summary>Can I use an existing project?</summary>
+            <p>Yes. The <a href="https://github.com/Louistuis/privatebridge#use-an-existing-project">project guide</a> shows one-session commands for the two CLIs. Keep generated configuration files and personal paths out of source control. Only one MCP session per role can hold the mailbox at a time.</p>
+          </details>
+          <details><summary>Does it require a subscription?</summary>
+            <p>PrivateBridge is free under the MIT license. It needs no account or API key. The two AI clients have their own access requirements, usage limits and potential costs. You can test the bridge offline without either client.</p>
+          </details>
+          <details><summary>How do I pause or stop it?</summary>
+            <p>Run the first command to mute installed notices. The second stops mailbox operations for both roles and keeps your history intact.</p>
+            <div class="terminal"><pre><code>python3 -I ~/.privatebridge/notice.py off
+python3 -I ~/.privatebridge/bridge.py stop</code></pre></div>
+            <p>Use <code>start</code> to reopen the mailbox and <code>on</code> to unmute notices. Close both clients to end the local server processes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="#overview"><img src="mark.svg" width="30" height="30" alt="">PrivateBridge</a>
+        <div><a href="https://github.com/Louistuis/privatebridge">GitHub</a>
+          <a href="https://github.com/Louistuis/privatebridge/releases">Releases</a>
+          <a href="https://github.com/Louistuis/privatebridge/blob/main/LICENSE">MIT license</a>
+          <a href="NOTICE.txt">Icon credit</a>
+        </div>
+      </div>
+      <p>© 2026 PrivateBridge contributors. An independent open-source project.</p>
+      <p>Claude Code is by Anthropic. Codex is by OpenAI. Neither company sponsors or endorses PrivateBridge.</p>
+    </div>
+  </footer>
+  <div id="feedback" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

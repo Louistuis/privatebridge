@@ -1,0 +1,25 @@
+# Private runtime, generated client files and local artifacts stay out of Git.
+/state/
+/.workspace/
+/workspace/
+**/.privatebridge/
+**/.mcp.json
+**/.codex/
+**/.claude/
+*.sqlite*
+*.db
+*.cursor
+*.lock
+*.zip
+*.tar.gz
+*.log
+*.jsonl
+*.local.*
+*.pem
+.env*
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+node_modules/
