@@ -1,10 +1,10 @@
-[![PrivateBridge connects Claude Code and Codex](docs/preview.png)](https://louistuis.github.io/privatebridge/)
+[![PrivateBridge connects Claude Code and Codex](docs/preview.png)](https://privatebridge.lou15.com/)
 
 # PrivateBridge
 
 A local mailbox for **Claude Code** and **Codex** on the same computer. Send a note, check who owns a task and see when a handoff has been received. Optional notices show an unread count at the next prompt.
 
-[Interactive demo and setup](https://louistuis.github.io/privatebridge/) · [Download v1.0.0](https://github.com/Louistuis/privatebridge/releases/tag/v1.0.0) · [MIT license](LICENSE)
+[Interactive demo and setup](https://privatebridge.lou15.com/) · [Download v1.0.0](https://github.com/Louistuis/privatebridge/releases/tag/v1.0.0) · [MIT license](LICENSE)
 
 ## Quick start
 
