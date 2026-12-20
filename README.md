@@ -4,7 +4,7 @@
 
 A local mailbox for **Claude Code** and **Codex** on the same computer. Send a note, check who owns a task and see when a handoff has been received. Optional notices show an unread count at the next prompt.
 
-[Interactive demo and setup](https://privatebridge.lou15.com/) · [Download v1.0.0](https://github.com/Louistuis/privatebridge/releases/tag/v1.0.0) · [MIT license](LICENSE)
+[Interactive demo and setup](https://privatebridge.lou15.com/) · [Download v1.0.0](https://github.com/Louistuis/privatebridge/releases/tag/v1.0.0) · [MITNC-1.0 license](LICENSE)
 
 ## Quick start
 
@@ -136,6 +136,6 @@ python3 -I bridge.py claude outbox </dev/null
 
 ## Credits and license
 
-Copyright © 2026 PrivateBridge contributors. Released under the [MIT license](LICENSE).
+Copyright © 2026 PrivateBridge contributors. Released under the [MITNC-1.0 license](LICENSE).
 
 PrivateBridge is an independent project for [Claude Code](https://code.claude.com/) by Anthropic and [Codex](https://developers.openai.com/codex/) by OpenAI. The GitHub mark comes from [Primer Octicons](docs/NOTICE.txt). Third-party names and marks belong to their owners.
